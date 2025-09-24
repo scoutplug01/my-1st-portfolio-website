@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="1st index.CSS">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Documentation</title>
+</head>
+<body>
+   
+    <!-- header and navigation -->
+     <header>
+        <h1>GitHub Documentation</h1>
+         <button id="theme-toggle"> Dark mode </button>      <!--dark mode toggle-->
+         <nav>
+            <ul>
+                <li> <a href="#dashboard">Dashboard overview</a></li>
+                <li> <a href="#repositories">Repositories</a></li>
+                <li> <a href="#commits">Commits & Branches</a></li>
+                <li> <a href="#issues">Issues & Pull Requests</a></li>
+                <li> <a href="#profile"> profile & settings</a></li>
+                <li> <a href="#notifications">Notifications Explore</a></li>
+                <li> <a href="#codespaces">Codespaces</a></li>
+            </ul>
+         </nav>
+     </header>
+
+<!-- main content -->
+ <main>
+
+<section id="dashboard">
+<h2>Dashboard Overview </h2>
+<p>the dashboard is the first thing you see after logging into GitHub ..... </p>
+<ul>
+<li>View recent repositories</li>
+<li>check updates from followed projects </li>
+<li>Quick links to creat new repositories</li>
+</ul>
+<img src="my own images/1 github.png" alt="GitHub LOGO">
+</section>
+
+
+<Section id="repositories">
+<h2>Repositories</h2>
+<p>A repositories is where your projects lives on GitHub ..... </p> 
+<ul>
+    <li>creat new repositories</li>
+    <li>clone repos to your local machine</li>
+    <li>star repos you like</li>
+    <li>delete repos when no longer needed</li>
+</ul>
+<img src="my own images/repos icon.png" alt="repositories icon">   
+</Section>
+
+<section id="commits">
+<h2>Commits & Branches</h2>
+<p>Commits are snapshots of your projects history. Branches allow multiple versions ..... </p>
+<ul>
+    <li>creat and switch between Branches</li>
+    <li>merge Branches into main</li>
+    <li>view commit history</li>
+</ul>
+<img src="my own images/git icion.png" alt="git">
+</section>
+
+<section id="issues">
+<h2>Issues & Pull Requests</h2>
+<p>Issues are used to track tasks and buys. Pull Requests are for merging changes ..... </p>
+<ul>
+    <li>creat and manage issues</li>
+    <li>open pull Requests</li>
+    <li>review and merge pull Requests</li>
+</ul>
+<img src="my own images/pull 1.jpg" alt="pull Requests icon">
+</section>
+
+
+<section id="profile">
+<h2>profile & settings</h2>
+<p>your profile shows your activity, repositories, and contributions ..... </p>
+<ul>
+    <li>edit your profile information</li>
+    <li>check your followers and following</li>
+    <li>update settings for security and prefrences</li>
+</ul>
+</section>
+
+
+<section id="notifications">
+<h2>Notifications & Explore</h2>
+<p>Notifications keeps you updated. Explore hlep you discover trending projects ..... </p>
+</section>
+
+
+<section id="codespaces">
+<h2>Codespaces</h2>
+<p>Codespaces allow you to develop directly in the cloud with GitHub's online editor ..... </p>
+</section>
+ </main>
+
+
+ <!-- back to top -->
+<button id="back-to-top">Top</button>
+
+
+<!-- footer -->
+ <footer>
+    <p>&copy; 2025 GitHub Documentation | Built for learning puruoses</p>
+ </footer>
+
+
+<!-- scripts -->
+<script>
+const toggleBtn = document.getElementById("theme-toggle");
+toggleBtn.addEventListener("click", () => {
+
+
+document.body.classList.toggle("dark-mode");
+if(document.body.classList.contains("dark-mode")){
+    toggleBtn.textContent = "light mode";
+}
+
+
+else{
+    toggleBtn.textContent = "dark mode";
+}
+} );
+
+
+
+
+// back to top button
+const backtotop = document.getElementById("back-to-top");
+window.addEventListener("scroll", () => {
+
+if(window.scrollY > 300){
+    backtotop.style.display="block";
+}
+
+else{
+    backtotop.style.display="none";
+}
+});
+backtotop.addEventListener("click", () =>{
+window.scrollTo({top:0, behavior: "smooth"});
+});
+</script>
+</body>
+</html>
